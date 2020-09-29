@@ -131,6 +131,10 @@ $ nfsstat -m
 
 If you get an access denied by server error while mounting
 
-```mount.nfs: access denied by server while mounting 192.168.64.1```
+```
+mount.nfs: access denied by server while mounting 192.168.64.1
+```
 make sure that /etc/exports ip address matches this
-```/Users/harshp/Code -alldirs -mapall=harshp 192.168.64.8```
+```
+/Users/harshp/Code -alldirs -mapall=harshp 192.168.64.8
+```
